@@ -1,0 +1,32 @@
+[
+  {
+    "testName": "Valid login",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expected": "success"
+  },
+  {
+    "testName": "Invalid login",
+    "username": "locked_out_user",
+    "password": "abcxyx",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login",
+    "username": " ",
+    "password": "abcxyx",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login",
+    "username": "abcxyz@xyz.com",
+    "password": " ",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login",
+    "username": " ",
+    "password": " ",
+    "expected": "failure"
+  }
+]
